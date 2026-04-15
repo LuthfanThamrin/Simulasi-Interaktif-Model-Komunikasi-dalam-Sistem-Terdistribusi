@@ -60,9 +60,6 @@ NODE_COLORS = {
     "stub"   : NODE_STUB,
 }
 
-# ──────────────────────────────────────────────
-#  METRIK
-# ──────────────────────────────────────────────
 metrics = {
     "RR" : {"count": 0, "latencies": [], "msgs": 0},
     "PS" : {"count": 0, "latencies": [], "msgs": 0},
